@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fashion Gallery — Шууд харах</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section>
+    <h2>your choose — Загварын хувцас</h2>
+
+    <div class="products" id="productGrid">
+      <!-- 12 хувцасны картууд -->
+      <article class="card" style="--i:0">
+        <img src="huvttasnii zuraguud/bomb.jpg"Хувцас 1">
+        <div class="badge">Шинэ</div>
+        <div class="meta">
+          <div class="title">jacket</div>
+          <div class="price">₮149,000</div>
+          <button onclick="openModal(event)" data-img="/391842f9-1016-40a7-9377-72b455c81dea.jpg" data-title="Хувцас 1" data-price="₮149,000" class="small">Quick view</button>
+        </div>
+      </article>
+
+      <article class="card" style="--i:1">
+        <img src="huvttasnii zuraguud/bomber.jpg"хувцас 2">
+        <div class="meta">
+          <div class="title">eye hoodei</div>
+          <div class="price">₮189,000</div>
+          <button onclick="openModal(event)" data-img="/54183560-50a8-484c-8a1d-b1db64eb547f.jpg" data-title="Хувцас 2" data-price="₮189,000" class="small">Quick view</button>
+        </div>
+      </article>
+
+      <article class="card" style="--i:2">
+        <img src="huvttasnii zuraguud/hodei.jpg"хувцас 3">
+        <div class="meta">
+          <div class="title">white shirt</div>
+          <div class="price">₮109,000</div>
+          <button onclick="openModal(event)" data-img="/6554c33c-0be4-49ee-850b-c0b9b806c82a.jpg" data-title="Хувцас 3" data-price="₮109,000" class="small">Quick view</button>
+        </div>
+      </article>
+
+      <article class="card" style="--i:3">
+        <img src="huvttasnii zuraguud/bomb.jpg"Хувцас 4">
+        <div class="meta">
+          <div class="title">bomber</div>
+          <div class="price">₮69,000</div>
+          <button onclick="openModal(event)" data-img="huvttasnii zuraguud/bomber 2.jpg" data-title="Хувцас 5" data-price="₮69,000" class="small">Quick view</button>
+        </div>
+      </article>
+
+      <article class="card" style="--i:4">
+        <img src="huvttasnii zuraguud/bomber.jpg"хувцас 5">
+        <div class="meta">
+          <div class="title">wind jacket
+          <div class="price">₮69,000</div>
+          <button onclick="openModal(event)" data-img="/bomber.jpg" data-title="Хувцас 6" data-price="₮69,000" class="small">Quick view</button>
+        </div>
+      </article>
+
+      <article class="card" style="--i:5">
+        <img src="huvttasnii zuraguud/hoodei.jpg"Хувцас 6">
+        <div class="meta">
+          <div class="title">top</div>
+          <div class="price">₮69,000</div>
+          <button onclick="openModal(event)" data-img="/emgtei shirt.jpg" data-title="Хувцас 7" data-price="₮69,000" class="small">Quick view</button>
+        </div>
+      </article>
+
+      <article class="card" style="--i:6">
+        <img src="huvttasnii zuraguud/jacket.jpg"Хувцас 8">
+        <div class="meta">
+          <div class="title">hoodei</div>
+          <div class="price">₮69,000</div>
+          <button onclick="openModal(event)" data-img="/hoodei.jpg" data-title="Хувцас 8" data-price="₮69,000" class="small">Quick view</button>
+        </div>
+      </article>
+
+      <article class="card" style="--i:7">
+        <img src="huvttasnii zuraguud/hoodei.jpg" alt="Хувцас 9">
+        <div class="meta">
+          <div class="title">leather</div>
+          <div class="price">₮69,000</div>
+          <button onclick="openModal(event)" data-img="/jacket har.jpg" data-title="Хувцас 9" data-price="₮69,000" class="small">Quick view</button>
+        </div>
+      </article>
+
+      <article class="card" style="--i:8">
+        <img src="huvttasnii zuraguud/polo.jpg"Хувцас 10">
+        <div class="meta">
+          <div class="title">polo shirt</div>
+          <div class="price">₮69,000</div>
+          <button onclick="openModal(event)" data-img="/nooson tsamts.jpg" data-title="Хувцас 10" data-price="₮69,000" class="small">Quick view</button>
+        </div>
+      </article>
+
+      <article class="card" style="--i:9">
+        <img src="huvttasnii zuraguud/polo.jpg"Хувцас 11">
+        <div class="meta">
+          <div class="title">shirt</div>
+          <div class="price">₮79,000</div>
+          <button onclick="openModal(event)" data-img="/polo.jpg" data-title="Хувцас 11" data-price="₮79,000" class="small">Quick view</button>
+        </div>
+      </article>
+
+      <article class="card" style="--i:10">
+        <img src="huvttasnii zuraguud/umd.jpg"Хувцас 12">
+        <div class="meta">
+          <div class="title">pants</div>
+          <div class="price">₮78,000</div>
+          <button onclick="openModal(event)" data-img="/umd.jpg" data-title="Хувцас 12" data-price="₮78,000" class="small">Quick view</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- modal -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-card" role="document">
+      <div style="display:flex;flex-direction:column;gap:12px">
+        <img id="modalImg" src="" alt="product" />
+      </div>
+      <div style="display:flex;flex-direction:column;gap:12px;padding:6px;">
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div>
+            <h3 id="modalTitle" style="margin:0">Бүтээгдэхүүн</h3>
+            <div class="small muted" id="modalSub">Тодорхойлолт</div>
+          </div>
+          <button class="close-btn" onclick="closeModal()">✕</button>
+        </div>
+        <div>
+          <div id="modalPrice" style="font-weight:700;font-size:20px">₮0</div>
+          <p class="muted small">Өнгө/Размер сонгох хэсэг, хүргэлт болон буцаалттай мэдээлэл энд байршина.</p>
+        </div>
+
+        <div style="display:flex;gap:10px;margin-top:auto">
+          <button class="cta" style="flex:1">Сагс руу нэмэх</button>
+          <button style="flex:1;border-radius:10px;border:1px solid rgba(15,23,42,0.06);background:transparent">Дэлгэрэнгүй</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('modal');
+    const modalImg = document.getElementById('modalImg');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalPrice = document.getElementById('modalPrice');
+    const modalSub = document.getElementById('modalSub');
+
+    function openModal(e){
+      const btn = e.currentTarget;
+      const img = btn.getAttribute('data-img');
+      const title = btn.getAttribute('data-title');
+      const price = btn.getAttribute('data-price');
+      modalImg.src = img;
+      modalTitle.textContent = title || 'Бүтээгдэхүүн';
+      modalPrice.textContent = price || '₮0';
+      modalSub.textContent = 'Жижиг тайлбар, материал, хэмжээний мэдээлэл...';
+      modal.classList.add('open');
+      modal.setAttribute('aria-hidden','false');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal(){
+      modal.classList.remove('open');
+      modal.setAttribute('aria-hidden','true');
+      document.body.style.overflow = '';
+    }
+
+    modal.addEventListener('click', (evt)=>{ if(evt.target === modal) closeModal(); });
+    document.addEventListener('keydown', (e)=>{ if(e.key === 'Escape') closeModal(); });
+  </script>
+
+</body>
+</html>
